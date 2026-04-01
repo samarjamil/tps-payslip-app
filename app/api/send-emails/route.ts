@@ -26,7 +26,7 @@ export async function POST(req: NextRequest) {
 
       try {
         await resend.emails.send({
-          from: 'TPS Pakistan <payslips@yourdomain.com>',
+          from: 'No-Reply <no-reply@tpsworldwide.com>',
           to: email,
           subject: `Your Pay Slip – ${monthYear}`,
           html: `
